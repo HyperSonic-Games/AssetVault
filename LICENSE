@@ -1,0 +1,41 @@
+HyperSonic Games Open Source License (HSG-OSL)
+
+Copyright (c) 2025 HyperSonic-Games
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. Any modifications, derivative works, or "mods" of the Software must:
+   - Be free of charge.
+   - Be released under an OSI-approved open source license.
+   - Clearly indicate that they are a modification of the original Software.
+   - Provide attribution to **HyperSonic-Games** and specify how the mod is affiliated
+     with the original project.
+
+3. **HyperSonic-Games** does not provide any warranty, guarantee, or support for
+   mods, nor is responsible for their quality, functionality, or safety.
+
+4. **HyperSonic-Games** may, at its discretion, acknowledge, merge, or use
+   improvements or fixes from mods. When using a fix or contribution from a mod
+   in the official source code, it must be credited in the following format:
+
+       // Fix by: [MODDER NAME]
+       // Description: Brief description of the fix or improvement
+       code
+
+5. **HyperSonic-Games** is not required to include the full mod code, only the
+   credit and description as above.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
